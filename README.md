@@ -1,2 +1,2 @@
 # projectname
-Making math fun at home! 
+Making math fun for all! 
